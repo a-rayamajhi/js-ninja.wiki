@@ -4,7 +4,7 @@
 git pull upstream develop
 ```
 
-**Branch off of `develop` branch. Suggested branch name <username>-<task #>**
+**Branch off of `develop` branch. Suggested branch name username-<task #>**
 
 > New Branch
 ```
