@@ -1,6 +1,9 @@
 JSNinja
 -
 
+[MileStone 1](https://docs.google.com/document/d/1W71uQYQwQKUuxmncT1BBgpEtK_ougVb2X4gkqrDA7-E/edit)
+
+
 [Project MileStone](https://content.bellevue.edu/cst/WEB/WEB330/Group%20Project%20112817.pdf)
 
 
@@ -8,3 +11,5 @@ JSNinja
 
 
 [Render stringified HTML](https://gomakethings.com/rendering-content-with-vanilla-javascript/)
+
+[TaskManager](https://docs.google.com/document/d/1NVlfdru8NNGjXsb9B5w9L8h950aR2Vwfz3ZF9gZSeqc/edit)
