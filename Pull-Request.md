@@ -29,7 +29,7 @@ git merge --no-ff develop
 ```
 git add -A (add to stage)
 git commit -m"<message> (Commit chang)
-git push origin <username>
+git push -uv origin <username>
 ```
 
 **Make Pull request**
