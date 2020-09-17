@@ -1,3 +1,9 @@
+**Set Upstream**
+```
+git remote add upstream <repo url>
+```
+
+
 **Pull changes from upstream**
 
 ```
